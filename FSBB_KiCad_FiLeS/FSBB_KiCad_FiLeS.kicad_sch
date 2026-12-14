@@ -306,6 +306,132 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:NetTie_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "NT"
+				(at 0 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NetTie_2"
+				(at 0 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Net tie, 2 pins"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "net tie short"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Net*Tie*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "NetTie_2_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NetTie_2_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Transistor_FET:IPP060N06N"
 			(pin_names
 				(hide yes)
@@ -719,12 +845,6 @@
 		(uuid "3202503d-78be-4ac6-b6ef-0f6766ad8f39")
 	)
 	(junction
-		(at 109.22 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "35df7ae3-07f7-4f60-9592-ba32fdf2edd8")
-	)
-	(junction
 		(at 171.45 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -734,7 +854,7 @@
 		(at 156.21 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "44c0fd55-1d87-42d5-863c-f80f2079a1ea")
+		(uuid "451883fe-c741-435e-a59c-7616f5b52951")
 	)
 	(junction
 		(at 92.71 81.28)
@@ -747,6 +867,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "668e42f8-4537-4ede-ba14-bdc7a5a0a28c")
+	)
+	(junction
+		(at 109.22 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c846d63-d7e2-4078-a848-dbbf5fb9a6c7")
 	)
 	(junction
 		(at 171.45 81.28)
@@ -771,6 +897,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d8bcff2f-04f9-48f5-a485-f1f680236635")
+	)
+	(wire
+		(pts
+			(xy 133.35 81.28) (xy 156.21 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03d1530e-7d4a-4a91-9b73-5d30ca655ee7")
 	)
 	(wire
 		(pts
@@ -811,16 +947,6 @@
 			(type default)
 		)
 		(uuid "2bcee58c-d365-453e-a922-8df1edc2b0db")
-	)
-	(wire
-		(pts
-			(xy 109.22 81.28) (xy 156.21 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f9f5bf9-a8af-4eaf-9ed4-2115d316ab07")
 	)
 	(wire
 		(pts
@@ -971,6 +1097,16 @@
 			(type default)
 		)
 		(uuid "c71be312-af02-4c3b-823d-1a3828a0a91e")
+	)
+	(wire
+		(pts
+			(xy 109.22 81.28) (xy 128.27 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6dacccb-5bc0-4f5f-9fab-7560024e980e")
 	)
 	(wire
 		(pts
@@ -1433,6 +1569,74 @@
 			(project ""
 				(path "/460b22fb-91cc-4340-a3fd-692b285db4ea"
 					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 130.81 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b2656f13-a212-40f8-9ed8-bd79b45ff67f")
+		(property "Reference" "NT1"
+			(at 130.81 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 130.81 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 130.81 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 130.81 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6507292b-5014-4c99-9bd4-d67171f40c5e")
+		)
+		(pin "1"
+			(uuid "d536c97d-6029-4464-9958-783dd9d9108b")
+		)
+		(instances
+			(project ""
+				(path "/460b22fb-91cc-4340-a3fd-692b285db4ea"
+					(reference "NT1")
 					(unit 1)
 				)
 			)
