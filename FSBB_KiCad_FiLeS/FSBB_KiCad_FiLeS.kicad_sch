@@ -833,84 +833,74 @@
 		)
 	)
 	(junction
-		(at 156.21 116.84)
+		(at 140.97 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "05299cae-5ebd-4caa-a9a4-4a9710d65fa2")
+		(uuid "03927a4a-aab9-4637-b1ca-164d50b2e8d6")
 	)
 	(junction
-		(at 129.54 116.84)
+		(at 114.3 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3202503d-78be-4ac6-b6ef-0f6766ad8f39")
 	)
 	(junction
-		(at 171.45 116.84)
+		(at 156.21 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "44030604-19d3-4be2-acf7-7be27c182242")
 	)
 	(junction
-		(at 156.21 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "451883fe-c741-435e-a59c-7616f5b52951")
-	)
-	(junction
-		(at 92.71 81.28)
+		(at 77.47 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "51064266-72ea-48f1-b1f2-7c11cbae9aef")
 	)
 	(junction
-		(at 92.71 116.84)
+		(at 77.47 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "668e42f8-4537-4ede-ba14-bdc7a5a0a28c")
 	)
 	(junction
-		(at 109.22 81.28)
+		(at 93.98 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8c846d63-d7e2-4078-a848-dbbf5fb9a6c7")
 	)
 	(junction
-		(at 171.45 81.28)
+		(at 156.21 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aec33c20-1981-4493-8e49-c8a1776384fd")
 	)
 	(junction
-		(at 156.21 97.79)
+		(at 140.97 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "afb465c8-06db-4b92-ac73-a708cd1c3f77")
 	)
 	(junction
-		(at 109.22 116.84)
+		(at 93.98 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "be2af216-576f-45dc-8aa3-ef96b57e665a")
 	)
 	(junction
-		(at 109.22 97.79)
+		(at 93.98 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d8bcff2f-04f9-48f5-a485-f1f680236635")
 	)
-	(wire
-		(pts
-			(xy 133.35 81.28) (xy 156.21 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03d1530e-7d4a-4a91-9b73-5d30ca655ee7")
+	(junction
+		(at 140.97 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dd295d64-f01b-4589-b782-43023b3ce93b")
 	)
 	(wire
 		(pts
-			(xy 171.45 104.14) (xy 171.45 116.84)
+			(xy 156.21 115.57) (xy 156.21 130.81)
 		)
 		(stroke
 			(width 0)
@@ -920,7 +910,17 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 97.79) (xy 156.21 106.68)
+			(xy 140.97 130.81) (xy 156.21 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1987018a-c0a6-4205-bd4a-f1020ee64bc6")
+	)
+	(wire
+		(pts
+			(xy 140.97 111.76) (xy 140.97 120.65)
 		)
 		(stroke
 			(width 0)
@@ -930,7 +930,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 116.84) (xy 156.21 116.84)
+			(xy 114.3 130.81) (xy 140.97 130.81)
 		)
 		(stroke
 			(width 0)
@@ -940,7 +940,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 81.28) (xy 109.22 81.28)
+			(xy 77.47 95.25) (xy 93.98 95.25)
 		)
 		(stroke
 			(width 0)
@@ -950,7 +950,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 116.84) (xy 109.22 115.57)
+			(xy 93.98 130.81) (xy 93.98 129.54)
 		)
 		(stroke
 			(width 0)
@@ -960,17 +960,17 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 81.28) (xy 171.45 81.28)
+			(xy 119.38 95.25) (xy 140.97 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "397f9594-da48-4ed7-b341-e509abb53561")
+		(uuid "383c2f7d-b47d-4f39-9a2d-930dd4df0a03")
 	)
 	(wire
 		(pts
-			(xy 92.71 116.84) (xy 109.22 116.84)
+			(xy 77.47 130.81) (xy 93.98 130.81)
 		)
 		(stroke
 			(width 0)
@@ -980,7 +980,17 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 116.84) (xy 129.54 116.84)
+			(xy 140.97 95.25) (xy 156.21 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "516806e6-119d-4ada-83c3-93d98bb9889f")
+	)
+	(wire
+		(pts
+			(xy 93.98 130.81) (xy 114.3 130.81)
 		)
 		(stroke
 			(width 0)
@@ -990,7 +1000,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 97.79) (xy 121.92 97.79)
+			(xy 93.98 111.76) (xy 113.03 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1000,17 +1010,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 116.84) (xy 171.45 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68adb07f-f6e3-46ed-b972-037028b0f492")
-	)
-	(wire
-		(pts
-			(xy 81.28 116.84) (xy 92.71 116.84)
+			(xy 66.04 130.81) (xy 77.47 130.81)
 		)
 		(stroke
 			(width 0)
@@ -1020,7 +1020,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 97.79) (xy 156.21 97.79)
+			(xy 120.65 111.76) (xy 140.97 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1030,7 +1030,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 97.79) (xy 109.22 105.41)
+			(xy 93.98 111.76) (xy 93.98 119.38)
 		)
 		(stroke
 			(width 0)
@@ -1040,7 +1040,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 105.41) (xy 92.71 116.84)
+			(xy 77.47 115.57) (xy 77.47 130.81)
 		)
 		(stroke
 			(width 0)
@@ -1050,7 +1050,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 81.28) (xy 175.26 81.28)
+			(xy 156.21 95.25) (xy 160.02 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1060,7 +1060,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 81.28) (xy 171.45 96.52)
+			(xy 156.21 95.25) (xy 156.21 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1070,7 +1070,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 91.44) (xy 156.21 97.79)
+			(xy 140.97 106.68) (xy 140.97 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1080,7 +1080,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 81.28) (xy 92.71 97.79)
+			(xy 77.47 95.25) (xy 77.47 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1090,7 +1090,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 116.84) (xy 175.26 116.84)
+			(xy 156.21 130.81) (xy 160.02 130.81)
 		)
 		(stroke
 			(width 0)
@@ -1100,7 +1100,17 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 81.28) (xy 128.27 81.28)
+			(xy 140.97 96.52) (xy 140.97 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8feb5ab-f8dc-4eb1-b8d2-747a180c37bc")
+	)
+	(wire
+		(pts
+			(xy 93.98 95.25) (xy 114.3 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1110,7 +1120,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 91.44) (xy 109.22 97.79)
+			(xy 93.98 105.41) (xy 93.98 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1120,7 +1130,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 81.28) (xy 92.71 81.28)
+			(xy 67.31 95.25) (xy 77.47 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1128,29 +1138,53 @@
 		)
 		(uuid "f22b476f-12a3-47ae-9394-3cab8c6fb8d2")
 	)
-	(label "VIN"
-		(at 81.28 81.28 0)
+	(global_label "Vin"
+		(shape output)
+		(at 67.31 95.25 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
-		(uuid "0ee95d48-3f3b-48e7-a00e-28e6a9e0a604")
+		(uuid "1270b313-9257-49d5-b6c6-a8366504ca14")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 61.4824 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
 	)
-	(label "VOUT"
-		(at 175.26 81.28 0)
+	(global_label "Vout"
+		(shape output)
+		(at 160.02 95.25 0)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify left)
 		)
-		(uuid "12d281d0-b979-4d71-9c94-d4b9b9686378")
+		(uuid "50468605-8a8b-40f6-92c7-16d444e07141")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.1175 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 171.45 100.33 0)
+		(at 156.21 111.76 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1159,7 +1193,7 @@
 		(fields_autoplaced yes)
 		(uuid "115a1e0e-17df-4a4c-acec-14620f2b7740")
 		(property "Reference" "C2"
-			(at 175.26 99.0599 0)
+			(at 160.02 110.4899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1168,7 +1202,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 175.26 101.5999 0)
+			(at 160.02 113.0299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1177,7 +1211,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.4152 104.14 0)
+			(at 157.1752 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1186,7 +1220,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 171.45 100.33 0)
+			(at 156.21 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1195,7 +1229,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 171.45 100.33 0)
+			(at 156.21 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1220,16 +1254,15 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:IPP060N06N")
-		(at 106.68 86.36 0)
+		(at 138.43 125.73 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "34ff3222-7d89-44a3-bee7-bbd5483f0e6d")
-		(property "Reference" "Q1"
-			(at 113.03 85.0899 0)
+		(uuid "23e0da0f-92dc-4b12-90a1-5bf9dc9a9cce")
+		(property "Reference" "Q3"
+			(at 144.78 124.4599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1237,8 +1270,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IPP060N06N"
-			(at 113.03 87.6299 0)
+		(property "Value" "IPB020N08N5ATMA1"
+			(at 144.78 127 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1246,8 +1279,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 111.76 88.265 0)
+		(property "Footprint" ""
+			(at 143.51 127.635 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1257,8 +1290,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IPP060N06N-DS-v02_02-en.pdf?fileId=db3a30433727a44301372c06d9d7498a"
-			(at 111.76 90.17 0)
+		(property "Datasheet" ""
+			(at 143.51 129.54 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1267,8 +1300,84 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "45A Id, 60V Vds, Single N-Channel Power MOSFET, 6mOhm Ron, TO-220"
-			(at 106.68 86.36 0)
+		(property "Description" "MOSFET N-CH 80V 173A TO-263-3"
+			(at 138.43 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "01095ebc-8277-4270-9c64-1e07519f41ee")
+		)
+		(pin "3"
+			(uuid "bf123d43-90a5-4447-bd4f-cd79346f0e02")
+		)
+		(pin "2"
+			(uuid "ac17175d-d82a-4996-b338-e3606956be63")
+		)
+		(instances
+			(project "FSBB_KiCad_FiLeS"
+				(path "/460b22fb-91cc-4340-a3fd-692b285db4ea"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_FET:IPP060N06N")
+		(at 91.44 100.33 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "34ff3222-7d89-44a3-bee7-bbd5483f0e6d")
+		(property "Reference" "Q1"
+			(at 97.79 99.0599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IPB020N08N5ATMA1"
+			(at 97.79 101.5999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 102.235 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "MOSFET N-CH 80V 173A TO-263-3"
+			(at 91.44 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1295,93 +1404,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:IPP060N06N")
-		(at 153.67 86.36 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5701f724-f495-4c6d-b8e3-f2bc6e1f4462")
-		(property "Reference" "Q4"
-			(at 160.02 85.0899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "IPP060N06N"
-			(at 160.02 87.6299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 158.75 88.265 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IPP060N06N-DS-v02_02-en.pdf?fileId=db3a30433727a44301372c06d9d7498a"
-			(at 158.75 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" "45A Id, 60V Vds, Single N-Channel Power MOSFET, 6mOhm Ron, TO-220"
-			(at 153.67 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ef0f69ca-96eb-406c-ac03-c1fac81dbe1f")
-		)
-		(pin "3"
-			(uuid "b2aeed65-9fe0-4566-a093-44b465860076")
-		)
-		(pin "2"
-			(uuid "a168748e-1b7f-46ab-9b1a-1039eacbc6a0")
-		)
-		(instances
-			(project "FSBB_KiCad_FiLeS"
-				(path "/460b22fb-91cc-4340-a3fd-692b285db4ea"
-					(reference "Q4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 129.54 116.84 0)
+		(at 66.04 130.81 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6ade7378-295a-4dd5-bd27-00c30240ad08")
-		(property "Reference" "#PWR01"
-			(at 129.54 123.19 0)
+		(uuid "4795abc4-f490-4141-a5d7-5eb9bd65464f")
+		(property "Reference" "#PWR03"
+			(at 59.69 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1390,15 +1423,16 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 129.54 121.92 0)
+			(at 62.23 130.8099 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 116.84 0)
+			(at 66.04 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1407,7 +1441,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 116.84 0)
+			(at 66.04 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1416,7 +1450,73 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 129.54 116.84 0)
+			(at 66.04 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "90162e46-e767-4578-9ce6-08083b974a8f")
+		)
+		(instances
+			(project "FSBB_KiCad_FiLeS"
+				(path "/460b22fb-91cc-4340-a3fd-692b285db4ea"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 114.3 130.81 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ade7378-295a-4dd5-bd27-00c30240ad08")
+		(property "Reference" "#PWR01"
+			(at 114.3 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 114.3 135.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 114.3 130.81 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1437,8 +1537,75 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 160.02 130.81 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7c898d93-fb4d-464a-b20c-a7bdc5915a52")
+		(property "Reference" "#PWR02"
+			(at 166.37 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 163.83 130.8099 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 160.02 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3a18d813-1dd6-4e68-8f72-d8074f5d6ded")
+		)
+		(instances
+			(project "FSBB_KiCad_FiLeS"
+				(path "/460b22fb-91cc-4340-a3fd-692b285db4ea"
+					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
-		(at 92.71 101.6 0)
+		(at 77.47 111.76 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1447,7 +1614,7 @@
 		(fields_autoplaced yes)
 		(uuid "8579b739-d3e4-4fee-b34c-6f4f4f185a58")
 		(property "Reference" "C1"
-			(at 96.52 100.3299 0)
+			(at 81.28 110.4899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1456,7 +1623,7 @@
 			)
 		)
 		(property "Value" "C"
-			(at 96.52 102.8699 0)
+			(at 81.28 113.0299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1465,7 +1632,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.6752 105.41 0)
+			(at 78.4352 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1474,7 +1641,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 92.71 101.6 0)
+			(at 77.47 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1483,7 +1650,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 92.71 101.6 0)
+			(at 77.47 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1508,7 +1675,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 125.73 97.79 90)
+		(at 116.84 111.76 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1517,7 +1684,7 @@
 		(fields_autoplaced yes)
 		(uuid "9c1f055d-fb98-4bf9-9b80-debe8e873847")
 		(property "Reference" "L1"
-			(at 125.73 92.71 90)
+			(at 116.84 106.68 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1525,7 +1692,7 @@
 			)
 		)
 		(property "Value" "L"
-			(at 125.73 95.25 90)
+			(at 116.84 109.22 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1533,7 +1700,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 125.73 97.79 0)
+			(at 116.84 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1542,7 +1709,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 125.73 97.79 0)
+			(at 116.84 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1551,7 +1718,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 125.73 97.79 0)
+			(at 116.84 111.76 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1575,17 +1742,93 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:IPP060N06N")
+		(at 138.43 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae97d075-b275-4612-a92a-2611fdb851e4")
+		(property "Reference" "Q4"
+			(at 144.78 100.3299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "IPB020N08N5ATMA1"
+			(at 144.78 102.8699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 103.505 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "MOSFET N-CH 80V 173A TO-263-3"
+			(at 138.43 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8c26894c-daf7-4fcc-b15d-dc2703fcee74")
+		)
+		(pin "3"
+			(uuid "d966656e-0d31-4a8c-9dc1-12a6ea2711fa")
+		)
+		(pin "2"
+			(uuid "6bed6029-c4c8-45c5-8677-489e68ff2832")
+		)
+		(instances
+			(project "FSBB_KiCad_FiLeS"
+				(path "/460b22fb-91cc-4340-a3fd-692b285db4ea"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:NetTie_2")
-		(at 130.81 81.28 0)
+		(at 116.84 95.25 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "b2656f13-a212-40f8-9ed8-bd79b45ff67f")
+		(uuid "c45ae241-9a09-48bd-b259-39560597beb1")
 		(property "Reference" "NT1"
-			(at 130.81 76.2 0)
+			(at 116.84 90.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1593,7 +1836,7 @@
 			)
 		)
 		(property "Value" "NetTie_2"
-			(at 130.81 78.74 0)
+			(at 116.84 92.71 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1601,7 +1844,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 130.81 81.28 0)
+			(at 116.84 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1610,7 +1853,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 130.81 81.28 0)
+			(at 116.84 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1619,7 +1862,7 @@
 			)
 		)
 		(property "Description" "Net tie, 2 pins"
-			(at 130.81 81.28 0)
+			(at 116.84 95.25 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1628,10 +1871,10 @@
 			)
 		)
 		(pin "2"
-			(uuid "6507292b-5014-4c99-9bd4-d67171f40c5e")
+			(uuid "5c33f620-7fcc-4569-b18c-923583786b84")
 		)
 		(pin "1"
-			(uuid "d536c97d-6029-4464-9958-783dd9d9108b")
+			(uuid "d305d2e9-b735-4bc5-a865-8e5a9e48e184")
 		)
 		(instances
 			(project ""
@@ -1644,16 +1887,16 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:IPP060N06N")
-		(at 106.68 110.49 0)
+		(at 91.44 124.46 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d079cf37-7c67-49ce-8932-4b0614297544")
+		(uuid "fd3c0653-ec9e-40d9-8917-9732b5a0fddf")
 		(property "Reference" "Q2"
-			(at 113.03 109.2199 0)
+			(at 97.79 123.1899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1661,8 +1904,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IPP060N06N"
-			(at 113.03 111.7599 0)
+		(property "Value" "IPB020N08N5ATMA1"
+			(at 97.79 125.7299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1670,8 +1913,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 111.76 112.395 0)
+		(property "Footprint" ""
+			(at 96.52 126.365 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1681,8 +1924,8 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IPP060N06N-DS-v02_02-en.pdf?fileId=db3a30433727a44301372c06d9d7498a"
-			(at 111.76 114.3 0)
+		(property "Datasheet" ""
+			(at 96.52 128.27 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1691,8 +1934,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "45A Id, 60V Vds, Single N-Channel Power MOSFET, 6mOhm Ron, TO-220"
-			(at 106.68 110.49 0)
+		(property "Description" "MOSFET N-CH 80V 173A TO-263-3"
+			(at 91.44 124.46 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1701,94 +1944,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "191f5082-6b65-4309-83b8-ff750f09b8cd")
+			(uuid "50346dd1-f01d-499f-b00d-95b30ca7dc21")
 		)
 		(pin "3"
-			(uuid "71462559-a951-4f65-afad-bbc46c269ae1")
+			(uuid "85ea1707-406f-48e5-882b-1e2ea6d45c17")
 		)
 		(pin "2"
-			(uuid "5d424e5f-dde6-4b23-84bd-3f4c764f9c01")
+			(uuid "6a927db6-0fef-44b4-aeae-54694dce0f0b")
 		)
 		(instances
 			(project "FSBB_KiCad_FiLeS"
 				(path "/460b22fb-91cc-4340-a3fd-692b285db4ea"
 					(reference "Q2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:IPP060N06N")
-		(at 153.67 111.76 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d5724dcd-036d-4106-8854-3b3870c87cc5")
-		(property "Reference" "Q3"
-			(at 160.02 110.4899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "IPP060N06N"
-			(at 160.02 113.0299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 158.75 113.665 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IPP060N06N-DS-v02_02-en.pdf?fileId=db3a30433727a44301372c06d9d7498a"
-			(at 158.75 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Description" "45A Id, 60V Vds, Single N-Channel Power MOSFET, 6mOhm Ron, TO-220"
-			(at 153.67 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d7d3594c-8bc1-40ce-ac4b-7b7f54e4ad76")
-		)
-		(pin "3"
-			(uuid "0aafe167-2bde-4010-83dc-f33676abd49c")
-		)
-		(pin "2"
-			(uuid "7f026e57-fce9-4a81-a39c-70c64f75071b")
-		)
-		(instances
-			(project "FSBB_KiCad_FiLeS"
-				(path "/460b22fb-91cc-4340-a3fd-692b285db4ea"
-					(reference "Q3")
 					(unit 1)
 				)
 			)
